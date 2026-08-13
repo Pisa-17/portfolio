@@ -1,0 +1,73 @@
+---
+import EldoriaImage from '../assets/eldoriamenu.png';
+import GitHubLogo from './icons/GitHubLogo.astro';
+import SocialPill from './SocialPill.astro';
+---
+
+<section id="projects" class="w-full lg:w-[740px] mx-auto py-24">
+
+    <h2 class="mb-5 flex items-center gap-3 text-2xl font-bold text-white">
+        <span class="font-mono text-green-400">&gt;_</span>
+        Projects
+    </h2>
+
+    <article class="overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]">
+
+        <img
+            src={EldoriaImage.src}
+            alt="Eldoria main menu"
+            class="w-full object-cover"
+        />
+
+        <div class="p-6">
+
+            <h3 class="text-2xl font-bold text-white">
+                Eldoria
+            </h3>
+
+            <p class="mt-2 text-white/70">
+                2D game developed in Java using Java2D as my
+                final software development project.
+            </p>
+
+            <!-- Technologies -->
+            <div class="mt-4 flex flex-wrap gap-2">
+
+                <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/70">
+                    Java
+                </span>
+
+                <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/70">
+                    Java2D
+                </span>
+
+                <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/70">
+                    OOP
+                </span>
+
+                <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/70">
+                    LaTeX
+                </span>
+
+            </div>
+
+            <!-- Links -->
+            <div class="mt-5 flex flex-wrap gap-3">
+
+                <SocialPill href="https://github.com/Pisa-17/TFG-DAM-Eldoria">
+                    <GitHubLogo />
+                    Source Code
+                </SocialPill>
+
+                <SocialPill href="https://github.com/Pisa-17/documentationEldoriaTFG">
+                    <GitHubLogo />
+                    Documentation
+                </SocialPill>
+
+            </div>
+
+        </div>
+
+    </article>
+
+</section>

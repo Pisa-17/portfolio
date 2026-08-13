@@ -1,46 +1,109 @@
-# Astro Starter Kit: Basics
+# Alejandro Orviz — Portfolio
 
-```sh
-npm create astro@latest -- --template basics
-```
+Personal portfolio built to showcase my experience, education and projects in software development, IT systems and cybersecurity.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## About
 
-## 🚀 Project Structure
+This portfolio serves as a central place for my technical background, professional experience and personal projects.
 
-Inside of your Astro project, you'll see the following folders and files:
+My current focus is on strengthening my knowledge in:
+
+- Linux and system administration
+- Computer networks
+- IT infrastructure
+- Cybersecurity
+- Offensive security
+- Software development
+
+## Tech Stack
+
+- [Astro](https://astro.build/)
+- Tailwind CSS
+- HTML
+- CSS
+- JavaScript
+
+The website is built using reusable Astro components and a responsive layout.
+
+## Project Structure
 
 ```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+src/
+├── assets/
+├── components/
+│   └── icons/
+├── layouts/
+├── pages/
+└── styles/
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+Main components include:
 
-## 🧞 Commands
+- `Header.astro`
+- `Experience.astro`
+- `Projects.astro`
+- `Education.astro`
+- `SocialPill.astro`
+- `Badge.astro`
 
-All commands are run from the root of the project, from a terminal:
+## Running Locally
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+Clone the repository:
 
-## 👀 Want to learn more?
+```bash
+git clone <repository-url>
+```
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Move into the project directory:
+
+```bash
+cd portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The development server will be available locally, usually at:
+
+```text
+http://localhost:4321
+```
+
+## Build
+
+Create a production build with:
+
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Featured Projects
+
+### Eldoria
+
+A 2D game developed in Java using Java2D as my final software development project.
+
+The project includes both the source code and its technical documentation written in LaTeX.
+
+## Contact
+
+You can find my professional profiles and contact information directly on the portfolio.
+
+---
+
+Built with Astro and Tailwind CSS.

@@ -1,11 +1,72 @@
 ---
-import Welcome from '../components/Welcome.astro';
+import LinkedInLogo from '../components/icons/LinkedInLogo.astro'
 import Layout from '../layouts/Layout.astro';
+import Badge from '../components/Badge.astro'
+import FotoPortfolio from '../assets/FotoPortfolio.jpeg';
+import SocialPill from '../components/SocialPill.astro';
+import GitHubLogo from '../components/icons/GitHubLogo.astro';
+import EmailLogo from '../components/icons/EmailLogo.astro';
+import Experience from '../components/Experience.astro'
+import Projects from '../components/Projects.astro';
+import Education from '../components/Education.astro';
+import Footer from '../components/Footer.astro';
+
+
+
+
+
+
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <Layout>
-	<Welcome />
+	<section class="w-full lg:w-[740px] mx-auto py-44 relative">
+		<img
+    class="rounded-full w-12 h-12 object-cover mb-4"
+    src={FotoPortfolio.src}
+    alt="Foto Portfolio"
+/>
+    <h1 id="about" class="text-white text-5xl font-bold gap-x-4" >Hey, I'm Alejandro 👋  <Badge>SYSTEM: AVAILABLE</Badge></h1>
+	<h2 class="text-2xl opacity-80">IT & Cybersecurity</h2>
+
+    <p class="mt-4">Computer Science student with a background in software development,
+	systems and cybersecurity. Currently building stronger foundations
+	in Linux, networking, infrastructure and offensive security.</p>
+
+	<ul class="mt-6 flex flex-wrap gap-3">
+  <li>
+    <div id="contact" class="mt-6 flex flex-wrap gap-3">
+
+  <SocialPill href="https://www.linkedin.com/in/alejandro-orviz-tech/">
+    <LinkedInLogo />
+    LinkedIn
+  </SocialPill>
+
+  <SocialPill href="https://github.com/Pisa-17">
+    <GitHubLogo />
+    GitHub
+  </SocialPill>
+
+  <SocialPill href="mailto:shxwn17@protonmail.com" external={false}>
+    <EmailLogo />
+    shxwn17@protonmail.com
+  </SocialPill>
+
+</div>
+
+	<section id="experience">
+		<Experience />
+	</section>
+  </li>
+  <section id="projects">
+	<Projects />
+  </section>
+  <section id="education">
+	<Education />
+  </section>
+</ul>
+	</section>
+	<Footer />
 </Layout>
